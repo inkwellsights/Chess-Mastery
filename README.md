@@ -8,6 +8,10 @@ This repository contains the routine, original audit code, methodology and aggre
 
 Private course content is backed up separately. This public folder is not a complete restore of Chessable or OnlyMove content or repetition history.
 
+## Current daily plan (from 2026-12-02)
+
+40 minutes a day, hard cap 45: reviews first (10), four new course lines (10), three 3+0 games (20). See daily_40min_routine.csv. The older weekly_chess_routine.csv is kept for reference but is no longer the plan.
+
 ## Daily use
 
 Import weekly_chess_routine.csv into Google Sheets. It repeats seven days with an 11-hour planned base and three slow games. Optional extra study is not in the base. The routine refers to private Chessable chapters, which are not distributed here.
