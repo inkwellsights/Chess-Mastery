@@ -13,9 +13,10 @@ The course content itself is private and not in this repository: it draws on boo
 | # | Chapter | Status |
 |---|---|---|
 | 1 | Quickstarter | v1 on Chessable, rebuild to template pending |
-| 2 | Exchange structures (3.exd5, 2.Nf3 d5 3.exd5, Panov) | planned (most common structure) |
+| 2 | Exchange structures (3.exd5, 2.Nf3 d5 3.exd5, 2.Nc3, 2.Bc4) | done: 16 lines on Chessable, engine-checked; video next |
 | 3 | Advance (3...Bf5, Short system ...c5) | planned |
 | 4 | Two Knights | planned |
+| 4b | Panov (4.c4) | planned |
 | 5 | Classical 4...Bf5 | planned |
 | 6 | Anti-Caro sidelines (2.Bc4, 2.f4, KIA, 2.c4, Fantasy) | planned |
 | 7 | Move orders, model games, refutations | planned |
@@ -24,3 +25,4 @@ The course content itself is private and not in this repository: it draws on boo
 
 ## Log
 - 2026-12-02: sources collected, OCR tool added, game statistics done, chapter order set.
+- 2026-12-02: chapter 2 (Exchange structures) built and imported. Built around one setup and four rules: bishop out before ...e6; ...Nc6 + ...Qc7 against Bd3/c3; no ...f5; ...e6/...Bd6/castle then ...b5-b4 or ...e5. An engine scan of the owner's games in this structure found ~80% of first big mistakes came before move 15, so this was an opening problem worth a chapter.
